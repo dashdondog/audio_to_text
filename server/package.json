@@ -1,0 +1,21 @@
+{
+  "name": "audio-analyzer-server",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "nodemon --ignore uploads/ index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "abort-controller": "^3.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "form-data": "^4.0.0",
+    "multer": "^1.4.5-lts.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
